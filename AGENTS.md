@@ -50,3 +50,5 @@ Every change must consider these areas:
 ## Git / GitHub
 
 If changing code around `git`, `gh`, source-control, or review behavior read [`docs/agents-md-refs/git-workflow.md`](./docs/agents-md-refs/git-workflow.md).
+
+In `HK-bruc1/orca`, follow the [solo fork workflow](./docs/agents-md-refs/solo-fork.md). Keep `main` a fast-forward-only mirror of `upstream/main`. Work on short branches from `personal` and run the gate against `--base=origin/personal` before integration. If the fork isn't initialized, confirm setup with the maintainer first.
